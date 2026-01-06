@@ -1,0 +1,18 @@
+body {
+  background: #f6f7fb;
+}
+
+.auth-page {
+  min-height: calc(100vh - 56px);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  border: 0;
+  border-radius: 14px;
+}
+
+.auth-card .form-control {
+  height: 44px;
+}
